@@ -12,8 +12,7 @@ Features:
 - Ending screen when you win
 
 How To Run:
-- Compile all the .java files
-- Import the JavaFX library
+- Download all the files in the repo (minus this README and design.docx)
 - Run the main function in the App.class (or the decompiled App.java) file
 
 Board Generation:
