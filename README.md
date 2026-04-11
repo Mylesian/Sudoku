@@ -3,6 +3,7 @@ Sudoku App
 Myles Godfrey
 
 Sudoku window application
+
 Features:
 - Fully solvable board every time
 - Difficulty selector
